@@ -1,0 +1,18 @@
+# Gowin IDE build output
+impl/
+*.fs
+*.vg
+*.posp
+*.adc
+
+# Gowin IDE run logs/cache
+run/
+*.log
+*.rpt.html
+*.rpt.txt
+
+# Editor/OS junk
+*.swp
+*~
+.DS_Store
+Thumbs.db

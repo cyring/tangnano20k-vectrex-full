@@ -1,23 +1,26 @@
 // Pin assign for Tang Nano 20K
 IO_LOC "sclk" 4;        // 27MHz system clock
+IO_PORT "sclk" IO_TYPE=LVCMOS33;
 
 IO_LOC "sw1" 88;	// Tactile Switch S1
+IO_PORT "sw1" IO_TYPE=LVCMOS33 PULL_MODE=UP;
 IO_LOC "sw2" 87;	// Tactile Switch S2
+IO_PORT "sw2" IO_TYPE=LVCMOS33 PULL_MODE=UP;
 
 // DAC
-IO_LOC "dac_clk"   76;
-IO_LOC "dac_cs_n"  80;
-IO_LOC "dac_ld_n"  42;
-IO_LOC "dac_sd0"   41;
-IO_LOC "dac_sd1"   56;
-IO_LOC "dac_sd2"   54;
-IO_LOC "audio_pwm" 51;
+IO_LOC "dac_clk"   76; IO_PORT "dac_clk"   IO_TYPE=LVCMOS33;
+IO_LOC "dac_cs_n"  80; IO_PORT "dac_cs_n"  IO_TYPE=LVCMOS33;
+IO_LOC "dac_ld_n"  42; IO_PORT "dac_ld_n"  IO_TYPE=LVCMOS33;
+IO_LOC "dac_sd0"   41; IO_PORT "dac_sd0"   IO_TYPE=LVCMOS33;
+IO_LOC "dac_sd1"   56; IO_PORT "dac_sd1"   IO_TYPE=LVCMOS33;
+IO_LOC "dac_sd2"   54; IO_PORT "dac_sd2"   IO_TYPE=LVCMOS33;
+IO_LOC "audio_pwm" 51; IO_PORT "audio_pwm" IO_TYPE=LVCMOS33;
 
 // Joystick 2
-IO_LOC "joystick_cs2"   72; IO_PORT "joystick_cs2"   PULL_MODE=NONE;
-IO_LOC "joystick_miso2" 71; IO_PORT "joystick_miso2" PULL_MODE=UP;
-IO_LOC "joystick_mosi2" 53; IO_PORT "joystick_mosi2" PULL_MODE=NONE;
-IO_LOC "joystick_clk2"  52; IO_PORT "joystick_clk2"  PULL_MODE=NONE;
+IO_LOC "joystick_cs2"   72; IO_PORT "joystick_cs2"   IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+IO_LOC "joystick_miso2" 71; IO_PORT "joystick_miso2" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC "joystick_mosi2" 53; IO_PORT "joystick_mosi2" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+IO_LOC "joystick_clk2"  52; IO_PORT "joystick_clk2"  IO_TYPE=LVCMOS33 PULL_MODE=NONE;
 
 // LEDs (Negative logic) They lit with '0'.
 IO_LOC 	"led[0]" 15; IO_PORT "led[0]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
@@ -29,3 +32,4 @@ IO_LOC  "led[5]" 20; IO_PORT "led[5]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
 
 // for debug
 IO_LOC "debug" 73;
+IO_PORT "debug" IO_TYPE=LVCMOS33;
